@@ -1,0 +1,32 @@
+# Python / build
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller / installers
+build/
+dist/
+release/
+App/
+*.spec.bak
+*.log
+
+# Test media / local fixtures (not redistributable)
+tests/demo/
+tests/fixtures/
+tests/landscapes/
+tests/*.png
+tests/*.out
+tests/*.err
+*.xmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local signing material
+*.pfx
+*.p12

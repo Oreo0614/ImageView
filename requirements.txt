@@ -1,0 +1,6 @@
+PyQt5==5.15.11
+rawpy==0.28.0
+Pillow==13.0.0
+pillow-heif==1.9.0
+exifread==3.5.1
+send2trash==2.2.0
