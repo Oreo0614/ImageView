@@ -32,6 +32,13 @@ jobs:
       - name: Build portable app
         run: python -m PyInstaller --noconfirm --clean ImageView.spec
 
+      - name: Assemble release docs
+        run: |
+          Copy-Item README.md,LICENSE,THIRD_PARTY_NOTICES.md dist\ImageView -Force
+          New-Item -ItemType Directory -Force dist\ImageView\docs | Out-Null
+          Copy-Item docs\*.jpg dist\ImageView\docs -Force
+          Copy-Item install.ps1,uninstall.ps1,'安装 ImageView.cmd','卸载 ImageView.cmd' dist\ImageView -Force
+
       - name: Install Inno Setup
         run: choco install innosetup --no-progress -y
 
