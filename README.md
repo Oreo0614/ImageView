@@ -2,6 +2,9 @@
 
 面向 Windows 10 的本地 RAW / 图片快速选片器。为“拍完马上挑片”设计：打开文件夹后，照片先以相机内嵌预览秒开，随后在后台换成高质量 RAW 解码；方向键翻片，1–5 星级，P/X 留用或淘汰，C 双图对比，Delete 直接进回收站。
 
+- GitHub：https://github.com/Oreo0614/ImageView
+- 下载：https://github.com/Oreo0614/ImageView/releases
+
 ![ImageView 界面](docs/screenshot.jpg)
 
 ## 已实现
